@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="bookingForm">
+        <form action="#">
+            <label for="direction">Direction: </label>
+            <select name="direction" id="direction">
+                <option value="Odesa-Lviv" selected>Odesa-Lviv</option>
+                <option value="Odesa-Kyiv">Odesa-Kyiv</option>
+                <option value="Odesa-Podilsk">Odesa-Podilsk</option>
+            </select>
+            <label for="date">Date: </label>
+            <input type="date" name="date" id="date">
+            <button id="search">Search</button>
+            <hr>
+            <div id="seatTable">
+                <table>
+                    <tr>
+                        <td>
+                            <label for="seat1">1</label>
+                            <input type="checkbox" name="seat" id="seat1" value="1">
+                        </td>
+                        <td>
+                            <label for="seat3">3</label>
+                            <input type="checkbox" name="seat" id="seat3" value="3">
+                        </td>
+                        <td>
+                            <label for="seat5">5</label>
+                            <input type="checkbox" name="seat" id="seat5" value="5">
+                        </td>
+                        <td>
+                            <label for="seat7">7</label>
+                            <input type="checkbox" name="seat" id="seat7" value="7">
+                        </td>
+                        <td>
+                            <label for="seat9">9</label>
+                            <input type="checkbox" name="seat" id="seat9" value="9">
+                        </td>
+                        <td>
+                            <label for="seat11">11</label>
+                            <input type="checkbox" name="seat" id="seat11" value="11">
+                        </td>
+                        <td>
+                            <label for="seat13">13</label>
+                            <input type="checkbox" name="seat" id="seat13"  value="13">
+                        </td>
+                        <td>
+                            <label for="seat15">15</label>
+                            <input type="checkbox" name="seat" id="seat15"  value="15">
+                        </td>
+                        <td>
+                            <label for="seat17">17</label>
+                            <input type="checkbox" name="seat" id="seat17" value="17">
+                        </td>
+                        <td>
+                            <label for="seat19">19</label>
+                            <input type="checkbox" name="seat" id="seat19" value="19">
+                        </td>
+                        <td>
+                            <label for="seat21">21</label>
+                            <input type="checkbox" name="seat" id="seat21" value="21">
+                        </td>
+                        <td>
+                            <label for="seat23">23</label>
+                            <input type="checkbox" name="seat" id="seat23" value="23">
+                        </td>
+                        <td>
+                            <label for="seat25">25</label>
+                            <input type="checkbox" name="seat" id="seat25" value="25">
+                        </td>
+                        <td>
+                            <label for="seat27">27</label>
+                            <input type="checkbox" name="seat" id="seat27" value="27">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="seat2">2</label>
+                            <input type="checkbox" name="seat" id="seat2" value="2">
+                        </td>
+                        <td>
+                            <label for="seat4">4</label>
+                            <input type="checkbox" name="seat" id="seat4" value="4">
+                        </td>
+                        <td>
+                            <label for="seat6">6</label>
+                            <input type="checkbox" name="seat" id="seat6" value="6">
+                        </td>
+                        <td>
+                            <label for="seat8">8</label>
+                            <input type="checkbox" name="seat" id="seat8" value="8">
+                        </td>
+                        <td>
+                            <label for="seat10">10</label>
+                            <input type="checkbox" name="seat" id="seat10" value="10">
+                        </td>
+                        <td>
+                            <label for="seat12">12</label>
+                            <input type="checkbox" name="seat" id="seat12" value="12">
+                        </td>
+                        <td>
+                            <label for="seat14">14</label>
+                            <input type="checkbox" name="seat" id="seat14" value="14">
+                        </td>
+                        <td>
+                            <label for="seat16">16</label>
+                            <input type="checkbox" name="seat" id="seat16" value="16">
+                        </td>
+                        <td>
+                            <label for="seat18">18</label>
+                            <input type="checkbox" name="seat" id="seat18" value="18">
+                        </td>
+                        <td>
+                            <label for="seat20">20</label>
+                            <input type="checkbox" name="seat" id="seat20" value="20">
+                        </td>
+                        <td>
+                            <label for="seat22">22</label>
+                            <input type="checkbox" name="seat" id="seat22" value="22">
+                        </td>
+                        <td>
+                            <label for="seat24">24</label>
+                            <input type="checkbox" name="seat" id="seat24" value="24">
+                        </td>
+                        <td>
+                            <label for="seat26">26</label>
+                            <input type="checkbox" name="seat" id="seat26" value="26">
+                        </td>
+                        <td>
+                            <label for="seat28">28</label>
+                            <input type="checkbox" name="seat" id="seat28" value="28">
+                        </td>
+                    </tr>
+                </table>
+                <p id="price">Total price: 0 $</p>
+                
+            </div>
+        </form>
+        <button id="book">Book</button>
+    </div>
+    <div id="myTickets">
+        <p><b>My tickets:</b></p>
+        <table id="ticketsTable">
+            <tr>
+                <th>Direction</th>
+                <th>Date</th>
+                <th>Seat</th>
+            </tr>
+            <template id="template">
+                <tr>
+                    <td>{{direction}}</td>
+                    <td>{{date}}</td>
+                    <td>{{seat}}</td>
+                </tr>
+            </template>
+        </table>
+    </div>
+    <script src="mustache.min.js"></script>
+    <script src="./main.js"></script>
+</body>
+
+</html>
